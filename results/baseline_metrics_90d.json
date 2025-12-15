@@ -1,0 +1,170 @@
+{
+  "naive": {
+    "test_accuracy": 0.46153846153846156,
+    "description": "Always predict class 1"
+  },
+  "logistic_regression": {
+    "train_accuracy": 0.7894736842105263,
+    "train_precision": 0.875,
+    "train_recall": 0.7,
+    "train_f1": 0.7777777777777778,
+    "train_auc": 0.8111111111111111,
+    "val_accuracy": 0.6666666666666666,
+    "val_precision": 1.0,
+    "val_recall": 0.3333333333333333,
+    "val_f1": 0.5,
+    "val_auc": 0.5555555555555556,
+    "test_accuracy": 0.5384615384615384,
+    "test_precision": 0.5,
+    "test_recall": 0.3333333333333333,
+    "test_f1": 0.4,
+    "test_auc": 0.4761904761904762
+  },
+  "random_forest": {
+    "train_accuracy": 1.0,
+    "train_precision": 1.0,
+    "train_recall": 1.0,
+    "train_f1": 1.0,
+    "train_auc": 1.0,
+    "val_accuracy": 0.6666666666666666,
+    "val_precision": 0.6,
+    "val_recall": 1.0,
+    "val_f1": 0.75,
+    "val_auc": 0.5555555555555556,
+    "test_accuracy": 0.46153846153846156,
+    "test_precision": 0.42857142857142855,
+    "test_recall": 0.5,
+    "test_f1": 0.46153846153846156,
+    "test_auc": 0.5952380952380952
+  },
+  "feature_importance": [
+    {
+      "feature": "risk_avg_word_length",
+      "importance": 0.10804099143149148
+    },
+    {
+      "feature": "risk_forward_looking_density",
+      "importance": 0.09359722615029882
+    },
+    {
+      "feature": "risk_fog_index",
+      "importance": 0.0899607710022895
+    },
+    {
+      "feature": "risk_uncertainty_density",
+      "importance": 0.08522709288544837
+    },
+    {
+      "feature": "risk_flesch_reading_ease",
+      "importance": 0.08199979216785663
+    },
+    {
+      "feature": "risk_text_length",
+      "importance": 0.06899911046517088
+    },
+    {
+      "feature": "risk_sentiment_std",
+      "importance": 0.06694069225133897
+    },
+    {
+      "feature": "risk_sentiment_mean",
+      "importance": 0.0617306478141938
+    },
+    {
+      "feature": "risk_flesch_kincaid_grade",
+      "importance": 0.05671554293021516
+    },
+    {
+      "feature": "risk_avg_words_per_sentence",
+      "importance": 0.0546202852109405
+    },
+    {
+      "feature": "risk_sentiment_neutral_ratio",
+      "importance": 0.05379690369493494
+    },
+    {
+      "feature": "risk_sentence_count",
+      "importance": 0.043870636532487566
+    },
+    {
+      "feature": "risk_risk_density",
+      "importance": 0.04207813879710177
+    },
+    {
+      "feature": "risk_sentiment_negative_ratio",
+      "importance": 0.03250940570036418
+    },
+    {
+      "feature": "risk_sentiment_positive_ratio",
+      "importance": 0.031039185303281088
+    },
+    {
+      "feature": "risk_word_count",
+      "importance": 0.028873577662586327
+    },
+    {
+      "feature": "mda_uncertainty_density",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_avg_word_length",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_avg_words_per_sentence",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_word_count",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentence_count",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_text_length",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentiment_std",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentiment_neutral_ratio",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentiment_mean",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentiment_negative_ratio",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_sentiment_positive_ratio",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_risk_density",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_forward_looking_density",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_flesch_reading_ease",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_flesch_kincaid_grade",
+      "importance": 0.0
+    },
+    {
+      "feature": "mda_fog_index",
+      "importance": 0.0
+    }
+  ]
+}

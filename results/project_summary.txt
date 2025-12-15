@@ -1,0 +1,48 @@
+EDGAR LLM INVESTMENT SIGNALS - PROJECT SUMMARY
+
+PROJECT OVERVIEW
+----------------
+ML pipeline extracting investment signals from SEC 10-K filings using NLP and FinBERT.
+
+DATA
+----
+- 39 10-K filings from 8 companies (AAPL, MSFT, AMZN, GOOGL, META, NVDA, JPM, XOM)
+- Time period: 2018-2025
+- Sections: MD&A, Risk Factors, Business Overview
+
+FEATURES (32 per filing)
+------------------------
+- FinBERT sentiment: mean, std, positive/negative/neutral ratios
+- Linguistic: word count, sentence count, avg word length
+- Readability: Flesch Reading Ease, Flesch-Kincaid Grade, Fog Index
+- Keywords: uncertainty, risk, forward-looking densities
+
+MODELS
+------
+Baseline:
+- Logistic Regression: 53.85% accuracy, 0.476 AUC
+- Random Forest: 46.15% accuracy, 0.595 AUC
+
+Advanced (90-day horizon):
+- XGBoost: 61.54% accuracy, 0.631 AUC
+- LightGBM: 53.85% accuracy, 0.500 AUC
+- CatBoost: 76.92% accuracy, 0.810 AUC (best)
+- Neural Network: 69.23% accuracy, 0.691 AUC
+
+TRADING STRATEGIES
+------------------
+Benchmark: 8.91% return, 0.41 Sharpe
+Long-Only (Top 3): 6.31% return, 0.36 Sharpe, 58.33% win rate
+Threshold >55%: 79.48% return, 1.90 Sharpe, 80.00% win rate (best)
+
+KEY FINDINGS
+------------
+1. Risk Factors section is most predictive
+2. Sentiment volatility more predictive than average sentiment
+3. Selective high-confidence trading outperforms
+
+LIMITATIONS
+-----------
+- Small sample size (39 filings)
+- Limited to 8 large-cap stocks
+- Time period 2018-2025 only
